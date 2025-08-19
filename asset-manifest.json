@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gigproject/static/css/main.e9e03acd.css",
+    "main.js": "/gigproject/static/js/main.b7c2f20b.js",
+    "static/js/453.f273662e.chunk.js": "/gigproject/static/js/453.f273662e.chunk.js",
+    "index.html": "/gigproject/index.html",
+    "main.e9e03acd.css.map": "/gigproject/static/css/main.e9e03acd.css.map",
+    "main.b7c2f20b.js.map": "/gigproject/static/js/main.b7c2f20b.js.map",
+    "453.f273662e.chunk.js.map": "/gigproject/static/js/453.f273662e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e9e03acd.css",
+    "static/js/main.b7c2f20b.js"
+  ]
+}
